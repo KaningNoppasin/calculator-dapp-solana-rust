@@ -12,7 +12,8 @@ solana_calculator_dapp = "H6DmYrVGB7nrrJnYug6A4qHhRma759DRX9ufszkAyZCP"
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+# cluster = "localnet"
+cluster = "Devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
