@@ -28,6 +28,13 @@ const Calculator = () => {
         setIsClickOperator(prevOp => !prevOp)
     }
 
+    const buttonClearHandler = () => {
+        setOperand1("")
+        setOperand2("")
+        setOperator("")
+        setIsClickOperator(false)
+    }
+
     const buttonEqualHandler = () => {
         console.log(`${operand1} ${operator} ${operand2}`);
     }
@@ -72,7 +79,7 @@ const Calculator = () => {
                     {/* Button Grid */}
                     <Grid templateColumns="repeat(4, 1fr)" gap={3}>
                         {/* Row 1 */}
-                        <Button h="60px" colorScheme="red" fontSize="lg" fontWeight="bold">AC</Button>
+                        <Button h="60px" colorScheme="red" fontSize="lg" fontWeight="bold" onClick={buttonClearHandler}>AC</Button>
                         <Button h="60px" colorScheme="red" fontSize="lg" fontWeight="bold"></Button>
                         {/* <Button h="60px" colorScheme="red" variant="outline" fontSize="lg" fontWeight="bold">C</Button> */}
                         {/* <Button h="60px" colorScheme="blue" fontSize="lg" fontWeight="bold">%</Button> */}
